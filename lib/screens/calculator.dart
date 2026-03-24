@@ -16,24 +16,22 @@ class CalculatorScreen extends StatelessWidget {
               padding: const EdgeInsets.all(8.0),
               child: Stack(
                 children: [
-                  // Imagen de fondo con los bordes redondeados
                   ClipRRect(
                     borderRadius: BorderRadius.circular(20),
                     child: Image.asset(
                       'assets/images/sonic.png',
                       height: 200,
                       width: double.infinity,
-                      fit: BoxFit.cover, // cubre todo el espacio
+                      fit: BoxFit.cover,
                     ),
                   ),
-                  // Texto encima
                   Positioned(
                     bottom: 16,
                     left: 16,
                     child: Text(
                       'Calculadora de IMC',
                       style: TextStyle(
-                        color: Colors.white,
+                        color: Colors.blueGrey,
                         fontSize: 24,
                         fontWeight: FontWeight.bold,
                       ),
